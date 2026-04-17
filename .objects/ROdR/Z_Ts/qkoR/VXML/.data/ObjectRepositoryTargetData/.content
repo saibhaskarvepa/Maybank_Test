@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-PBB-yV7ck-Ted2YUGlnRw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="310, 61, 75, 16" ElementType="Text" FullSelectorArgument="&lt;wnd cls='wxWindowNR' title='Panel_SingaporeHub' /&gt;&lt;wnd cls='Button' title='Shipments' /&gt;&lt;wnd cls='Static' title='  Resetting...  ' /&gt;" Guid="55f0a995-3181-44b2-9d59-82d2793ff1d2" ScopeSelectorArgument="&lt;wnd app='shipmenttracker.exe' cls='wxWindowNR' title='Shipment Tracker — Singapore Hub' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="1c35889ee94420f67ff2a27e6c18e4ef.jpg" xmlns="">0_B-pYJQFTUeAzT7XwTEYKg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">NativeTrigger</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

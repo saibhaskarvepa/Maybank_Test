@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Resetting...",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "VXMLREXpdE-sMJgnsTZdYw",
+  "Reference": "fBQyAsWJaE2dENURxnINIg/VXMLREXpdE-sMJgnsTZdYw",
+  "ParentRef": "fBQyAsWJaE2dENURxnINIg/qkoRCT_SxkuSsRWkg7av3g",
+  "Created": "2026-04-17T08:11:34.781252Z",
+  "Updated": "2026-04-17T08:11:34.781252Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

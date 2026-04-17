@@ -1,0 +1,6 @@
+{
+  "Name": "Maybank_Test",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}

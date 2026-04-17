@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="G1pj3Z1XJE-7XgIQV4dvWg" Reference="fBQyAsWJaE2dENURxnINIg/5n0UV5vJzUePCSFFmk7QOA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="21, 87, 378, 412" ElementType="List" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd cls='wxWindowNR' title='Panel_SingaporeHub' /&gt;&lt;wnd cls='Button' title='Shipments' /&gt;&lt;wnd cls='SysListView32' /&gt;" Guid="644e7ad4-6a91-4748-b54e-cdeb6fd275a5" ScopeSelectorArgument="&lt;wnd app='shipmenttracker.exe' cls='wxWindowNR' title='Shipment Tracker — Singapore Hub' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="f692ec781772261bee390311d67ef633.jpg" xmlns="">01fxo5ycWDEyIcvq4Pz6JVQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

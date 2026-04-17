@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Shipment Tracker — Singapore Hub",
+  "Type": "Screen",
+  "Id": "SBY9W1G_Ykmt52ZzyKuwYg",
+  "Reference": "fBQyAsWJaE2dENURxnINIg/SBY9W1G_Ykmt52ZzyKuwYg",
+  "ParentRef": "fBQyAsWJaE2dENURxnINIg/Z_Tsg7I190WkAea7fzLAiA",
+  "Created": "2026-04-17T08:31:56.9064601Z",
+  "Updated": "2026-04-17T08:31:56.9064601Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.30.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
